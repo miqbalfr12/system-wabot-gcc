@@ -1,0 +1,25 @@
+{
+ "name": "system-wabot",
+ "version": "1.0.0",
+ "description": "",
+ "main": "index.js",
+ "scripts": {
+  "test": "echo \"Error: no test specified\" && exit 1",
+  "dev": "nodemon index.js",
+  "start": "node index.js"
+ },
+ "keywords": [],
+ "author": "",
+ "license": "ISC",
+ "dependencies": {
+  "dotenv": "^17.4.2",
+  "express": "^5.2.1",
+  "qrcode": "^1.5.4",
+  "qrcode-terminal": "^0.12.0",
+  "socket.io": "^4.8.3",
+  "whatsapp-web.js": "github:pedroslopez/whatsapp-web.js"
+ },
+ "devDependencies": {
+  "nodemon": "^3.1.14"
+ }
+}

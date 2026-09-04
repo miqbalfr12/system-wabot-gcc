@@ -1,0 +1,69 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Runtime data
+pids
+*.pid
+*.seed
+*.pid.lock
+
+# Dependency directories
+node_modules/
+jspm_packages/
+
+# TypeScript cache
+*.tsbuildinfo
+
+# Optional npm/yarn cache
+.npm
+.yarn
+
+# Environment variables
+.env
+.env.test
+.env.production
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# OS metadata
+.DS_Store
+Thumbs.db
+
+# Build outputs
+dist/
+build/
+out/
+
+# WhatsApp Bot Session & Auth files (Common for Baileys, whatsapp-web.js, etc.)
+auth_info_baileys/
+baileys_auth_info/
+.wwebjs_auth/
+.wwebjs_cache/
+session/
+sessions/
+whatsapp-session*/
+tokens/
+*.json.bak
+
+# Uploads / Temp files
+temp/
+tmp/
+uploads/
+downloads/
